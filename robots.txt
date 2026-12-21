@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vishes91.github.io/master-account/sitemap.xml
