@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>master account — мастер-аккаунт</title>
+<style>
+  :root { --bg:#12161a; --fg:#f3efe6; --muted:#b7b0a4; --amber:#e2a04a; --line:#2a3138; --raised:#1b2127; --paper:#f3efe6; --ink:#1c140c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 Georgia, "Times New Roman", serif; }
+  a { color:inherit; }
+  .bar { height:4px; background:var(--amber); }
+  header, main, footer { max-width:920px; margin:0 auto; padding:20px 16px; }
+  header { display:flex; justify-content:space-between; align-items:center; }
+  .mark { font-size:22px; letter-spacing:.04em; }
+  .btn { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:999px; background:var(--amber); color:#1c140c; text-decoration:none; font-family:system-ui,sans-serif; font-weight:650; font-size:14px; border:0; cursor:pointer; }
+  h1 { font-size:clamp(32px,5vw,48px); line-height:1.1; font-weight:500; margin:12px 0; }
+  h2 { font-size:32px; font-weight:500; margin:0 0 8px; }
+  .muted { color:var(--muted); font-family:system-ui,sans-serif; }
+  .amber { color:var(--amber); font-family:system-ui,sans-serif; font-size:13px; font-weight:700; }
+  section { border-top:1px solid var(--line); padding:36px 0; }
+  .grid2 { display:grid; gap:18px; }
+  @media (min-width:800px) { .grid2 { grid-template-columns:1fr 1fr; } }
+  article.card { background:var(--raised); border-radius:16px; padding:20px; }
+  ul.brands { list-style:none; padding:0; margin:12px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  @media (min-width:800px) { ul.brands { grid-template-columns:1fr 1fr 1fr; } }
+  ul.brands li { background:var(--raised); border-radius:12px; padding:12px; }
+  ul.brands strong { display:block; font-size:18px; font-weight:500; }
+  ul.brands span, ol, .step p { font-family:system-ui,sans-serif; color:var(--muted); font-size:14px; }
+  ol.steps { list-style:none; padding:0; }
+  ol.steps li { display:grid; grid-template-columns:32px 1fr; gap:10px; margin:14px 0; }
+  .n { color:var(--amber); font-size:22px; }
+  form { background:var(--paper); color:var(--ink); border-radius:16px; padding:20px; font-family:system-ui,sans-serif; }
+  label { display:block; font-size:13px; margin:12px 0 6px; }
+  input, select, textarea { width:100%; min-height:44px; border:1px solid #ddd4c6; border-radius:10px; padding:10px 12px; font:16px/1.4 system-ui,sans-serif; background:#fff; color:var(--ink); }
+  textarea { min-height:88px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px; }
+  pre { white-space:pre-wrap; background:#fff; border-radius:12px; padding:12px; font:14px/1.45 system-ui,sans-serif; }
+  details { border-bottom:1px solid var(--line); padding:10px 0; font-family:system-ui,sans-serif; }
+  summary { cursor:pointer; min-height:36px; }
+  footer { color:var(--muted); font-family:system-ui,sans-serif; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<header>
+  <div class="mark">master account</div>
+  <a class="btn" href="https://t.me/master_akkount_bot">Написать</a>
+</header>
+<main>
+  <p class="amber">Мастер-аккаунт на ваш автомобиль</p>
+  <h1>Мастер-аккаунт на Li Auto, Zeekr, XPeng, BYD и соседние марки.</h1>
+  <p class="muted">Отдельно — русификация головного устройства XPeng.</p>
+  <p><a class="btn" href="#zayavka">Оставить заявку</a></p>
+  <p class="muted">@master_akkount_bot</p>
+
+  <section>
+    <div class="grid2">
+      <article class="card">
+        <h2>Мастер-аккаунт</h2>
+        <p class="muted">Личная привязка автомобиля в облаке марки. С неё открывается приложение, можно отдать доступ семье и не зависеть от человека, который привёз машину из Китая.</p>
+        <p class="muted">Имеет смысл, если приложения нет, в нём чужой номер, или вы числитесь гостем, а не владельцем.</p>
+      </article>
+      <article class="card">
+        <h2>Русификация XPeng</h2>
+        <p class="muted">Открываю ADB, устанавливаю приложения и меняю язык системы на русский или английский. Русский есть в XOS 5.4 и выше.</p>
+        <p class="muted">Только XPeng.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <p class="amber">Марки</p>
+    <h2>С чем уже работаю</h2>
+    <ul class="brands">
+      <li><strong>Li Auto</strong><span>Lixiang, Лисян</span></li>
+      <li><strong>XPeng</strong><span>аккаунт и язык системы</span></li>
+      <li><strong>Zeekr</strong><span>вся линейка</span></li>
+      <li><strong>IM Motors</strong><span>Zhiji</span></li>
+      <li><strong>Rising Auto</strong><span>Feifan</span></li>
+      <li><strong>BYD</strong><span>электрички и гибриды</span></li>
+      <li><strong>Denza</strong><span>семья BYD</span></li>
+      <li><strong>Fang Cheng Bao</strong><span>Fangchengbao</span></li>
+      <li><strong>Geely</strong><span>включая Galaxy</span></li>
+      <li><strong>Volvo</strong><span>если аккаунт китайский</span></li>
+      <li><strong>Aion</strong><span>GAC Aion</span></li>
+      <li><strong>Trumpchi</strong><span>GAC Trumpchi</span></li>
+      <li><strong>Changan</strong><span>UNI, CS и соседние</span></li>
+      <li><strong>Deepal</strong><span>обычно как Changan</span></li>
+      <li><strong>Haval</strong><span>Great Wall</span></li>
+      <li><strong>Tank</strong><span>Great Wall</span></li>
+      <li><strong>Ora</strong><span>Great Wall</span></li>
+      <li><strong>Neta</strong><span>Nezha</span></li>
+      <li><strong>Leapmotor</strong><span>вся линейка</span></li>
+      <li><strong>Dongfeng eπ</strong><span>серия eπ</span></li>
+      <li><strong>Aeolus</strong><span>Dongfeng Aeolus</span></li>
+      <li><strong>Volkswagen ID</strong><span>серия ID</span></li>
+      <li><strong>BAIC</strong><span>напишите модель</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <p class="amber">Как идёт</p>
+    <h2>Сначала срок и цена. Потом работа.</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><div><strong>Пишете суть</strong><p>Марка, модель, год и город.</p></div></li>
+      <li><span class="n">2</span><div><strong>Называю условия</strong><p>До начала — срок и цена.</p></div></li>
+      <li><span class="n">3</span><div><strong>Делаю</strong><p>Мастер-аккаунт на вашу марку. На XPeng ещё ADB: приложения и язык системы.</p></div></li>
+    </ol>
+  </section>
+
+  <section id="zayavka">
+    <p class="amber">Заявка</p>
+    <h2>Напишите данные по машине и какая услуга необходима</h2>
+    <p class="muted">Кнопка откроет @master_akkount_bot с готовым текстом. Пока вы сами не нажмёте «отправить» в Telegram, сообщение не уходит.</p>
+    <form id="lead">
+      <label for="service">Что нужно</label>
+      <select id="service" required>
+        <option value="Мастер-аккаунт">Мастер-аккаунт</option>
+        <option value="Русификация XPeng">Русификация XPeng</option>
+        <option value="Мастер-аккаунт и русификация XPeng">И то и другое, XPeng</option>
+      </select>
+      <label for="brand">Марка</label>
+      <input id="brand" required placeholder="Например Zeekr" />
+      <label for="model">Модель и год</label>
+      <input id="model" required placeholder="001, 2024" />
+      <label for="city">Город</label>
+      <input id="city" required />
+      <label for="contact">Как связаться</label>
+      <input id="contact" required placeholder="@ник или телефон" />
+      <label for="note">Комментарий</label>
+      <textarea id="note"></textarea>
+      <div class="row">
+        <button class="btn" type="submit">Открыть Telegram</button>
+      </div>
+      <pre id="preview" hidden></pre>
+    </form>
+  </section>
+
+  <section>
+    <h2>Коротко</h2>
+    <details><summary>Это удалённо?</summary><p class="muted">Да</p></details>
+    <details><summary>Сколько стоит?</summary><p class="muted">Зависит от марки. Срок и цену называю до работы.</p></details>
+    <details><summary>Как делаете язык на XPeng?</summary><p class="muted">Открываю ADB, устанавливаю приложения и меняю язык системы на русский или английский.</p></details>
+  </section>
+</main>
+<footer>
+  <div class="mark">master account</div>
+  <p><a href="https://t.me/master_akkount_bot">@master_akkount_bot</a></p>
+</footer>
+<script>
+  const form = document.getElementById("lead");
+  const preview = document.getElementById("preview");
+  function message() {
+    const v = (id) => document.getElementById(id).value.trim();
+    const lines = [
+      "Здравствуйте. Заявка с сайта master account.",
+      "",
+      "Нужно: " + v("service"),
+      "Марка: " + v("brand"),
+      "Модель: " + v("model"),
+      "Город: " + v("city"),
+      "Как связаться: " + v("contact"),
+      v("note") ? "Комментарий: " + v("note") : ""
+    ].filter(Boolean);
+    return lines.join("\n");
+  }
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const text = message();
+    preview.hidden = false;
+    preview.textContent = text;
+    location.href = "https://t.me/master_akkount_bot?text=" + encodeURIComponent(text);
+  });
+</script>
+</body>
+</html>
